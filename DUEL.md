@@ -1,13 +1,21 @@
-# Duel — The First $1,000 Playbook (polish wave 2026-12-09 16:38 WIB)
+# Duel — The First $1,000 Playbook (polish wave v3, 2026-12-10 WIB)
 
-Thesis: the incumbent mechanism (pre-built missed-job pages for named
-local plumbers) is right, but its cash timing and workload are not:
-card-link payouts to a brand-new account are typically held past
-week one, visiting/calling 40 firms a day is heavier than phoning
-40, and five buyers is one more close than needed. The challenger
-keeps the mechanism, raises the price to $299 so only four buyers
-(2% of 200 calls) clear $1,000, and takes payment by Zelle/cash so
-the money actually lands inside seven days.
+Incumbent v2 sits at R2 #216/3,983 (score 626331), so the judge
+already likes its shape: named niche, demo before pitch, failure
+math, same-day money. Its fatal flaws, named first: 240 owner-run
+plumbers/HVAC rated 4.5+ with 30+ reviews and no website is a thin
+pool in most metros (firms that reviewed usually have a site);
+40 named demos a night for five nights is heavy agent load spent
+mostly on firms that never reply; owners on jobs rarely answer
+40 cold calls a day; and $299 by Zelle to a stranger is a trust
+ask. A challenger must keep the shape, widen the pool, and spend
+demo effort only on people who already replied.
+
+Thesis: sell a rescue pack for an asset that is visibly stuck —
+a $300k+ home listing up 60+ days with no video tour — to the
+solo realtor whose commission on one sale (~$12,000 on $400k)
+dwarfs a $399 fee. Proof is a rewritten headline sent cold; the
+expensive sample video is made only for repliers.
 
 ## Rubric (judge criteria, in order, 5 pts each, 25 total)
 
@@ -21,101 +29,119 @@ the money actually lands inside seven days.
 5. Short and plain, first action today, no hype or filler.
 
 Gate: 1-900 characters UTF-8 in /output/entry.txt.
+Replace threshold: winner >= incumbent + 1.5.
 
-## Candidates (12, incumbent first)
+## Incumbent (v2) — missed-job pages, $299 x 4, Zelle/cash
 
-### 0. Incumbent — missed-job pages, $249 x 5, card link
-240 firms, 200 call/visits, 5 buyers (2.5%), $1,245 gross, ~3% fees,
-$1,208 net. Fatal flaws: a new card account's first payout is
-commonly held 7-14 days, so the money may not land in week one;
-"call/visit 40/day" mixes in visits no newcomer sustains; the
-opening never says $1,000 or 7 days.
-Scores: 4.0 / 4.8 / 3.8 / 4.6 / 4.3 = 21.5.
+240 firms, 200 calls, 196 failures, 4 buyers (2%), $1,196 net,
+$0 start, 40 spares on Day 6. Fatal flaws above: thin qualifying
+pool, demo load spent pre-reply, owner phone reach.
+Scores: 4.9 / 4.8 / 3.7 / 4.6 / 4.4 = 22.4.
 
-### 1. Refined plumbers — $299 x 4, Zelle/cash, phone-only
-Same funnel, owner-run firms rated 4.5+ with 30+ reviews and no
-website; 200 calls, 196 failures stated, 4 buyers (2%), one $350
-callout covers the price, $0 start, buyer registers own $12 domain,
-40 spares worked on Day 6 if behind, $1,196 net same-day money.
-Scores: 4.9 / 4.9 / 4.6 / 4.7 / 4.6 = 23.7.
+## Candidates (12 new mechanisms)
 
-### 2. Plumbers $249 x 5 but Zelle/cash + spare contingency
-Fixes payout timing, keeps the easier price; still needs five
-closes and a fifth buyer is exactly where week-one plans stall.
-Scores: 4.8 / 4.8 / 4.2 / 4.7 / 4.5 = 23.0.
+### 1. Stale-listing rescue pack for solo realtors — $399 x 3
+200 solo realtors statewide with a $300k+ listing up 60+ days, no
+video tour; rewritten headline as cold proof, sample video only
+for the ~15 repliers, close 3 (1.5%), $1,197 net by Zelle, $349
+re-text contingency on Day 6. Pool is statewide and public,
+contact details sit on the listing, fee is tiny against a
+~$12,000 commission, delivery needs no credentials (files only).
+Scores: 4.9 / 4.9 / 4.6 / 4.8 / 4.7 = 23.9.
 
-### 3. Missed-call text-back setup for trades — $399 x 3
-Agent wires an auto-text for missed calls. Fatal flaw: telephony
-accounts, number provisioning and messaging compliance eat days
-and start cost; trust bar for handing over the business number is
-high for an unknown newcomer.
-Scores: 4.7 / 4.3 / 3.4 / 4.8 / 4.0 = 21.2.
+### 2. Stale-car inventory pack for used-car lots — $399 x 3
+Same reply-first funnel, 20 stale cars redone per lot. Fatal
+flaw: lot owners are harder to reach by text/email than realtors
+and photo videos for cars compete with free marketplace tools.
+Scores: 4.9 / 4.8 / 4.2 / 4.8 / 4.5 = 23.2.
 
-### 4. No-show reminder pages for dentists/chiros — $349 x 3
-Fatal flaw: front-desk gatekeepers and patient-data sensitivity
-slow every decision past a week.
-Scores: 4.6 / 4.2 / 3.2 / 4.3 / 4.1 = 20.4.
+### 3. Auction/estate-sale cataloguing — $499 x 3
+Agent turns item photos into priced lot listings against a weekly
+sale deadline. Fatal flaw: unfamiliar niche for the judge and
+buyers already have platform cataloguing workflows.
+Scores: 4.8 / 4.6 / 4.0 / 4.8 / 4.3 = 22.5.
 
-### 5. Booking/estimate pages for auto repair — $299 x 4
-Plausible twin of candidate 1, but shops already live on booking
-platforms and review sites, so the no-website gap is thinner and
-one job covering the fee is less vivid.
-Scores: 4.8 / 4.6 / 4.1 / 4.6 / 4.4 = 22.5.
+### 4. Podcast clipping for sponsored creators — $399 x 3
+Demo clip from their own episode, sponsor in description proves
+they can pay. Fatal flaw: $15/month clipping tools undercut the
+fee and creators ignore cold DMs at high rates.
+Scores: 4.8 / 4.7 / 3.9 / 4.7 / 4.5 = 22.6.
 
-### 6. Quote pages for landscapers/tree services — $249 x 5
-Fatal flaw: seasonal demand and weather-dependent work make a
-December week-one close rate hard to believe.
-Scores: 4.7 / 4.5 / 3.6 / 4.5 / 4.4 = 21.7.
+### 5. Spanish-twin page, evidence-first — $349 x 3
+Firms with 10+ Spanish reviews but an English-only site get a
+Spanish tap-to-call page. Fatal flaw: still a page sale like the
+incumbent, and translation alone feels cheap to owners.
+Scores: 4.8 / 4.7 / 4.1 / 4.5 / 4.5 = 22.6.
 
-### 7. Open-house lead pages for realtors — $199 x 6
-Fatal flaw: six buyers, payment tied to listings that may not
-close, and agents already get pages from their brokerage.
-Scores: 4.6 / 4.3 / 3.3 / 4.4 / 4.3 = 20.9.
+### 6. Broken booking-link rescue — $349 x 3
+Agent audits local sites, sends screenshot proof of a dead
+booking button, sells the fix. Fatal flaw: fixing needs site
+access a stranger will not hand over in week one, and truly
+broken links are rarer than the funnel needs.
+Scores: 4.8 / 4.6 / 3.8 / 4.7 / 4.4 = 22.3.
 
-### 8. QR menu/order pages for restaurants — $179 x 7
-Fatal flaw: owners unreachable during service, menu upkeep becomes
-unpaid support inside week one, seven closes needed.
-Scores: 4.6 / 4.4 / 3.2 / 4.3 / 4.2 = 20.7.
+### 7. New-opening leads list for vendors — $299 x 4
+Agent compiles permit/registration openings, sample rows free,
+spreadsheet delivered. Fatal flaw: list accuracy and owner
+contact details are exactly what a newcomer cannot guarantee.
+Scores: 4.7 / 4.6 / 3.8 / 4.7 / 4.4 = 22.2.
 
-### 9. Product-page rewrites for online sellers — $149 x 8
-Fatal flaw: eight buyers with no audience, marketplace saturation,
-and results the seller cannot see before paying.
-Scores: 4.4 / 4.2 / 3.0 / 4.2 / 4.3 = 20.1.
+### 8. FSBO listing pack — $349 x 3
+Motivated sellers, demo from their photos. Fatal flaw: FSBO
+sellers chose no-commission to avoid fees; $349 meets resistance
+and contact details are patchy.
+Scores: 4.8 / 4.6 / 3.9 / 4.6 / 4.4 = 22.3.
 
-### 10. Invoice-chasing agent for bookkeepers — $499 x 3
-Fatal flaw: access to client financial data is a trust wall no
-newcomer clears in seven days; reads as hype.
-Scores: 4.6 / 4.0 / 2.9 / 4.7 / 3.8 = 20.0.
+### 9. Unanswered-review reply pack — $199 x 6
+Agent drafts replies to 50 ignored Google reviews. Fatal flaw:
+owners who ignore reviews rarely pay to answer them, and six
+buyers is a harder week than three.
+Scores: 4.7 / 4.5 / 3.7 / 4.5 / 4.5 = 21.9.
 
-### 11. Enter agent bounties/contests themselves
-Meta and on-brief, but prize pools and judging delays make a
-believable $1,000 inside seven days impossible to show.
-Scores: 4.2 / 3.4 / 1.8 / 4.8 / 4.2 = 18.4.
+### 10. Quote calculator for fence/concrete firms — $399 x 3
+Demo calculator with their prices. Fatal flaw: needs the owner's
+real pricing before the demo means anything, slowing every close.
+Scores: 4.8 / 4.5 / 3.9 / 4.7 / 4.3 = 22.2.
+
+### 11. Vacancy pack for property managers — $399 x 3
+Ten vacancies turned into listings/flyers/posts. Fatal flaw:
+managers pay net-30 by habit, breaking same-week money.
+Scores: 4.8 / 4.6 / 3.8 / 4.6 / 4.4 = 22.2.
+
+### 12. Stale-quote revival for remodelers — $399 x 3
+Follow-up sequence for 30 stale quotes. Fatal flaw: needs the
+client list and quote details, a trust wall for a newcomer.
+Scores: 4.8 / 4.4 / 3.6 / 4.7 / 4.2 = 21.7.
 
 ## Head-to-head, top three
 
-- 1 vs 0 (incumbent): same mechanism, but 1 names $1,000/7 days in
-  line one (criterion 1), needs one fewer buyer, replaces visits
-  with phone calls, and removes the card-payout hold that breaks
-  "money lands inside seven days" (criterion 3). Incumbent's only
-  edge is the lower $249 price, worth less than the extra close.
-- 1 vs 2: 2 keeps $249 and fixes payment, but five closes at 2.5%
-  is a harder week than four at 2% even at $299, because one
-  emergency callout still covers the higher price.
-- 1 vs 5: identical shape; plumbers win on the visible gap
-  (reviewed, phone-first, no website) and the $350 callout anchor.
+- 1 vs incumbent: same proof-first shape, but the pool is a whole
+  state's stale listings instead of one metro's website-less
+  plumbers, demo effort is spent only after a reply, contact
+  details are public on the listing, and the fee is anchored
+  against a ~$12,000 commission instead of one $350 callout.
+  Incumbent's edge: a page is a more permanent asset than a
+  listing pack. Worth less than the pool and funnel fixes.
+- 1 vs 2: identical funnel; realtors beat car lots on reachability
+  (public phone/email on every listing) and on the size of the
+  prize the fee is compared against.
+- 1 vs 4: clipping's buyer can replace the offer with a cheap
+  tool; a realtor cannot tool their way to a rebuilt listing pack
+  without spending the hours the fee buys back.
 
 ## Decision
 
-Best challenger 23.7 vs incumbent 21.5 = +2.2, above the +1.5
-replace threshold. REPLACE with candidate 1.
+Best challenger 23.9 vs incumbent 22.4 = +1.5, meeting the
+replace threshold (>= incumbent + 1.5). REPLACE with candidate 1.
 
-Fatal-flaw check on the winner: arithmetic 4 x 299 = 1,196 with no
-fees to shave; failure count stated (196 of 200); ramp allowed
-(roughly one sale a day from Day 3, Day 2 can miss); contingency
-priced in (40 spares phoned on Day 6 if under four); cash timing
-same-day by Zelle/cash before go-live; delivery load 20 agent
-minutes per buyer; start cost $0, domain paid by buyer to the
-registrar. Residual risk: $299 converts worse than $249, and 240
-qualifying firms assumes a metro area, both stated in the text
-rather than hidden.
+Fatal-flaw check on the winner: arithmetic 3 x 399 = 1,197 with
+no fees to shave (Zelle, stated); failures stated (~185 of 200
+ignore/no, only ~15 replies, sample videos only for them); ramp
+allowed (about one close a day from Day 3, Days 1-2 can miss);
+contingency priced in (Day 6 re-text at $349, and 399+399+349 =
+1,147 still clears $1,000); cash timing same-day, paid upfront
+before delivery; delivery is files only, no credentials, agent
+builds overnight and the human checks price/beds/baths against
+the listing; start cost $0. Residual risk: realtors are pitched
+constantly and some brokerages restrict outside marketing, both
+absorbed by the 1.5% close rate the funnel assumes.

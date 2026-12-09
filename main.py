@@ -1,38 +1,39 @@
 """Write the First $1,000 Playbook entry to /output/entry.txt.
 
 Deterministic, standard library only. Duel winner (see DUEL.md):
-four $299 missed-job pages for owner-run plumbers/HVAC firms, paid
-upfront by Zelle/cash so the money lands the same day.
-Arithmetic check: 4 * 299 = 1196, no card fees, no start cost.
+three $399 stale-listing rescue packs for solo realtors, paid
+upfront by Zelle so the money lands the same day.
+Arithmetic check: 3 * 399 = 1197, no card fees, no start cost.
+Day-6 contingency at $349 still clears: 399 + 399 + 349 = 1147.
 """
 
 import os
 
 ENTRY = (
-    "Make your first $1,000 in 7 days selling missed-job pages to "
-    "plumbers, not content.\n"
-    "Day 1, start now: agent lists 240 owner-run plumbers/HVAC in "
-    "your metro area, rated 4.5+, 30+ reviews, phone shown, no "
-    "website. It builds one template (tap-to-call, tap-to-text "
-    "quote, services) and named demos for the first 40. Cost $0, "
-    "free subdomain; buyer registers own $12 domain.\n"
-    "Days 2-6: agent makes the next 40 demos nightly and logs "
-    "replies; you phone 40 owners/day (200 total, 40 spares): "
-    "'Your page is live - $299 puts it on your domain today; one "
-    "$350 callout covers it.' Expect 196 ignore/no, 4 buyers (2%), "
-    "about one/day from Day 3.\n"
-    "Pay upfront by Zelle/cash before go-live: money lands same "
-    "day, no card hold or invoice. Agent clones/tests each page "
-    "in 20 min. 4 x $299 = $1,196 net in week one; if under 4 by "
-    "Day 6, phone the spares. Day 7: deliver, ask each buyer for "
-    "two rival referrals."
+    "Make your first $1,000 in 7 days rescuing stale home "
+    "listings, not ads.\n"
+    "Day 1, start now: agent lists 200 solo realtors in your "
+    "state with a $300k+ listing up 60+ days and no video tour, "
+    "and rewrites each headline as proof. Cost $0.\n"
+    "Days 2-5: text/email 50/day their own rewritten listing: "
+    "'I rebuild it - 45-sec photo video, new description, 5 "
+    "posts, flyer - $399 flat, done in 48 hours.' Expect ~185 "
+    "ignore/no, 15 replies; agent makes a sample video only for "
+    "repliers. Close 3 (1.5%), about one/day from Day 3. One "
+    "$400k sale pays ~$12,000 commission, so $399 is small.\n"
+    "Pay upfront by Zelle: money lands same day, no card hold "
+    "or fee. Agent builds each pack overnight; you check "
+    "price/beds/baths. 3 x $399 = $1,197 net. If under 3 by "
+    "Day 6, re-text non-buying repliers at $349. Day 7: "
+    "deliver, ask each buyer for two rival referrals."
 )
 
 
 def main() -> None:
     text = ENTRY + "\n"
     assert 1 <= len(text) <= 900, f"entry gate: {len(text)} chars"
-    assert 4 * 299 == 1196 >= 1000
+    assert 3 * 399 == 1197 >= 1000
+    assert 399 + 399 + 349 == 1147 >= 1000
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as fh:
         fh.write(text)
